@@ -19,7 +19,7 @@ function Fundraising() {
         </p>
       </motion.div>
 
-      {/* 2 Campaign Cards - ORIGINAL DESIGN */}
+      {/* 2 Campaign Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
         {/* Milo Card - PINK */}
         <Card className="group overflow-hidden">
@@ -70,7 +70,7 @@ function Fundraising() {
         </Card>
       </div>
 
-      {/* Total Impact Card - ORIGINAL */}
+      {/* Total Impact Card */}
       <Card className="p-12 text-center">
         <Heart className="w-24 h-24 text-pink-400 mx-auto mb-8 animate-pulse" />
         <h2 className="text-3xl font-bold text-gray-900 mb-4">Total Impact</h2>
