@@ -1,8 +1,34 @@
-# React + Vite
+# 🐾 CareTails - Animal Rescue Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Hero Image](https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1400&q=80)
 
-Currently, two official plugins are available:
+**Faster rescues, transparent care.** Report animals in distress → Connect with NGOs → Track treatment in real-time.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- 🗺️ **Live Rescue Map** - Real-time animal locations
+- 📱 **Quick Report** - Photo + GPS upload
+- 📊 **NGO Dashboard** - Case management
+- 💰 **Fundraising** - Direct treatment funding
+- 📈 **Analytics** - Rescue insights
+- 🕐 **Tracking** - Timeline updates
+
+## 🚀 Quick Start
+npm install
+npm run dev
+
+
+## 📱 Pages
+| Route | Feature |
+|-------|---------|
+| `/` | Hero + Stats + Live Map |
+| `/report` | Photo upload + GPS |
+| `/dashboard` | NGO case management |
+| `/analytics` | Rescue analytics |
+| `/fundraising` | Crowdfunding campaigns |
+| `/tracking` | Real-time updates |
+| `/map` | Interactive map |
+| `/ngos` | NGO directory |
+
+## 🛠️ Tech Stack
+React + Vite + Tailwind CSS + React Router
+Framer Motion + Leaflet Maps + Lucide Icons
